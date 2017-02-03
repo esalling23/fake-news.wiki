@@ -1,1 +1,0 @@
-This page holds the theory and methodology guiding this project. 
