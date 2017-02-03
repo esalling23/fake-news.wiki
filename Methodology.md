@@ -1,0 +1,1 @@
+Holds the methodological and theoretical framework of the project.
