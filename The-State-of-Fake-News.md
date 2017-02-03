@@ -1,0 +1,1 @@
+This is a journalistic look at what fake news is, how it is relevant in the context of the current times, and how it is evolving with current events. 
